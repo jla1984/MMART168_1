@@ -3,7 +3,7 @@ body {
     flex-direction: column;
     align-items: center;
     min-height: 100vh;
-    background-image: url("/Images/Grass.jpeg");
+    background-image: url("Images/Grass.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;

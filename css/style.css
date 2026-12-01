@@ -1,0 +1,175 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url("/Images/Grass.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: url("/Images/nat733.cur"), auto !important;
+}
+
+.navbar-toggler {
+       border-color: #EFF9FC;
+       background-color: #EFF9FC;
+       margin: 0 auto;
+}
+
+.nav-btn {
+       font-size: 28px;
+       font-family: Garamond, serif;
+       color: #EFF9FC;
+       border-color: #EFF9FC;
+       border: 7px solid;
+       border-style: outset;
+       background-color: rgba(14, 105, 55, .5);
+       transition: 0.5s;
+}
+
+.custom-navbar {
+       background-size: 100% 100%;
+       background-repeat: no-repeat;
+       background-position: center;
+}
+
+.nav-btn:hover {
+       color: #0E6937;
+       border-color: #0E6937;
+       border-style: inset;
+       cursor: url("/Images/batcursor.cur"), auto !important;
+       background-color: rgba(239, 249, 252, .5);
+}
+
+.nav-item {
+       padding: 10px 10px;
+}
+
+.li {
+       width: auto;
+       height: 40px;
+       display: block;
+       position: relative;
+       bottom: 2px;
+}
+
+svg text {
+    fill: #EFF9FC;
+}
+
+h1 {
+    font-family: Garamond, serif;
+    color: #EFF9FC;
+    margin-bottom: 0;
+}
+
+h3 {
+    font-family: Garamond, serif;
+    color: #EFF9FC;
+    margin-top: 0;
+}
+
+.contentbox {
+   background-color: rgba(14, 105, 55, .5);
+   font-family: 'Courier New', Courier, monospace;
+   color: #EFF9FC; 
+   text-align: center;
+   margin-top: 35px;
+}
+
+td {
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+.menuimage {
+    width: 100px;
+    height: auto;
+}
+
+.menuitems{
+    display: flex;
+    align-items: center; /* vertically centers text with image */
+    gap: 10px; /* space between image and text */
+}
+
+.staytuned {
+    width: 300px;
+    height: auto;
+}
+
+.moreitemscoming {
+    margin-top: 20px;
+}
+
+.underconstruction {
+    width: 500px;
+    height: auto;
+}
+
+.logo {
+    width: 30%;
+    height: auto;
+}
+
+.ball1 img {
+    width: 50px;
+    height: auto;
+}
+
+.ball2 img {
+    width: 50px;
+    height: auto;
+}
+
+.ball3 img {
+    width: 50px;
+    height: auto;
+}
+
+.baseball {
+    width: 80px;
+    position: absolute;
+}
+
+html, body {
+    margin: 0;
+    overflow: hidden;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #EFF9FC;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #EFF9FC;
+}
+
+#story {
+    display: none;
+    background-color: #0E6937;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    color: #EFF9FC;
+}
+
+#catName {
+    margin-top: 50px;
+}
+
+.teamtable {
+   background-color: rgba(14, 105, 55, .5);
+   font-family: 'Courier New', Courier, monospace;
+   color: #EFF9FC; 
+   text-align: center;
+}

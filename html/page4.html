@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catfeine Baseball League</title>
+    <link href="/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                    <a class="btn btn-outline-dark mx-10 nav-btn" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="btn btn-outline-dark mx-10 nav-btn" href="page2.html">Team of the Week</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="btn btn-outline-dark mx-10 nav-btn" href="page3.html">Iced Coffee Menu</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="btn btn-outline-dark mx-10 nav-btn" href="page4.html">Fan Fun Zone</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <input id="catName" placeholder="Cat Name">
+    <input id="teamName" placeholder="Team Name">
+    <input id="drink" placeholder="Iced Coffee Flavor">
+    <input id="verb" placeholder="Past Tense Verb">
+    <input id="object" placeholder="Random Object">
+    <input id="number" placeholder="Number">
+    <button onclick="makeMadLib()">Create Story</button>
+    <p id="story"></p>
+    <script src="/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/madlib.js"></script>
+</body>
+</html>

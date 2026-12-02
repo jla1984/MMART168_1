@@ -3,11 +3,11 @@ body {
     flex-direction: column;
     align-items: center;
     min-height: 100vh;
-    background-image: url("Images/Grass.jpeg");
+    background-image: url("../Images/Grass.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    cursor: url("/Images/nat733.cur"), auto !important;
+    cursor: url("../Images/nat733.cur"), auto !important;
 }
 
 .navbar-toggler {
@@ -37,7 +37,7 @@ body {
        color: #0E6937;
        border-color: #0E6937;
        border-style: inset;
-       cursor: url("/Images/batcursor.cur"), auto !important;
+       cursor: url("../Images/batcursor.cur"), auto !important;
        background-color: rgba(239, 249, 252, .5);
 }
 
